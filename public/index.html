@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Algiers Weather Station</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Algiers weather station</h1>
+
+    <section class="current">
+      <div><span id="temperature">--</span><small>Temperature (°C)</small></div>
+      <div><span id="humidity">--</span><small>Humidity (%)</small></div>
+    </section>
+    <p id="updated">Loading…</p>
+    <button id="fetchBtn">Fetch Now</button>
+    <p id="status" role="status"></p>
+
+    <h2>Last 24 hours</h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Date and time</th><th>Temperature</th><th>Humidity</th></tr></thead>
+        <tbody id="last24"></tbody>
+      </table>
+    </div>
+
+    <h2>All stored readings</h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Date and time</th><th>Temperature</th><th>Humidity</th><th></th></tr></thead>
+        <tbody id="all"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
