@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #eaf1f4; color: #12303f; }
+main { max-width: 720px; margin: auto; padding: 24px 16px; }
+h2 { margin-top: 32px; font-size: 1.15rem; }
+.current { display: flex; background: #12506b; color: #fff; border-radius: 8px; }
+.current div { flex: 1; padding: 20px; }
+.current span { display: block; font-size: 3.5rem; font-weight: 300; }
+button { padding: 10px 22px; font: inherit; border: 0; border-radius: 6px; background: #12506b; color: #fff; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+.scroll { max-height: 320px; overflow: auto; background: #fff; border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #dbe5ea; }
+th { position: sticky; top: 0; background: #fff; }
+td button { padding: 3px 10px; background: #a4343a; }
